@@ -4,7 +4,7 @@
   "name": "Discord",
   "description": "Talk, chat and hang out with communities and friends.",
   "version": "1.0.158",
-  "image": "ghcr.io/containerpak/discord@sha256:dbf727d3c57d8205720ef595d0844f071ec322b2faddb12565d6667c85b45db7",
+  "image": "ghcr.io/containerpak/discord@sha256:670088d7c76498b835e28eda0e3ad481bc5c2ec78e9a08a0a8d129890fab0ebd",
   "runtime_sources": [
     {
       "name": "discord-1.0.158.deb",
